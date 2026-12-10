@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ANLaeAjOFas=",
+  "success": true,
+  "projectFilePath": "/home/bender/Descargas/paginas_amarillas_aytoalco/dotnet/AlcobendasContactos.csproj",
+  "expectedPackageFiles": [
+    "/home/bender/.nuget/packages/microsoft.net.illink.tasks/10.0.15/microsoft.net.illink.tasks.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

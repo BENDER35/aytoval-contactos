@@ -1,0 +1,2 @@
+/home/bender/Descargas/paginas_amarillas_aytoalco/dist/windows/AlcobendasContactos.pdb
+/home/bender/Descargas/paginas_amarillas_aytoalco/dist/windows/AlcobendasContactos.exe

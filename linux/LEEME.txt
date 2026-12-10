@@ -1,0 +1,41 @@
+# aytoval Contactos — Linux / macOS
+
+## Requisitos
+Java 17 o superior. Comprueba con:
+
+```bash
+java -version
+```
+
+Si no lo tienes:
+- Debian/Ubuntu: `sudo apt install openjdk-17-jre`
+- Fedora: `sudo dnf install java-17-openjdk`
+- macOS (Homebrew): `brew install openjdk@17`
+
+## Uso rápido
+```bash
+./aytoval --help
+./aytoval search sac
+./aytoval search cultura --district Norte
+./aytoval people --party PSOE
+./aytoval show policia-central
+./aytoval list --category Seguridad --json
+```
+
+Si el lanzador no tiene permisos de ejecución:
+```bash
+chmod +x aytoval
+```
+
+También puedes ejecutar directamente el JAR:
+```bash
+java -jar aytovalContactos.jar search sac
+```
+
+## Datos
+Los datos oficiales van incrustados en el JAR. Para actualizarlos sin
+recompilar, descarga los CSV actualizados y usa:
+
+```bash
+./aytoval list --data-dir ./data
+```

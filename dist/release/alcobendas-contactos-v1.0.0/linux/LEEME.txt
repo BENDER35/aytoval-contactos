@@ -1,0 +1,41 @@
+# Alcobendas Contactos — Linux / macOS
+
+## Requisitos
+Java 17 o superior. Comprueba con:
+
+```bash
+java -version
+```
+
+Si no lo tienes:
+- Debian/Ubuntu: `sudo apt install openjdk-17-jre`
+- Fedora: `sudo dnf install java-17-openjdk`
+- macOS (Homebrew): `brew install openjdk@17`
+
+## Uso rápido
+```bash
+./alcobendas --help
+./alcobendas search sac
+./alcobendas search cultura --district Norte
+./alcobendas people --party PSOE
+./alcobendas show policia-central
+./alcobendas list --category Seguridad --json
+```
+
+Si el lanzador no tiene permisos de ejecución:
+```bash
+chmod +x alcobendas
+```
+
+También puedes ejecutar directamente el JAR:
+```bash
+java -jar AlcobendasContactos.jar search sac
+```
+
+## Datos
+Los datos oficiales van incrustados en el JAR. Para actualizarlos sin
+recompilar, descarga los CSV actualizados y usa:
+
+```bash
+./alcobendas list --data-dir ./data
+```

@@ -1,0 +1,33 @@
+# Alcobendas Contactos — Windows
+
+## Requisitos
+Ninguno. `AlcobendasContactos.exe` es autocontenido (.NET 10, win-x64):
+no hace falta instalar .NET ni Java.
+
+## Uso rápido
+Abre una consola (PowerShell o CMD) en esta carpeta y ejecuta:
+
+```bat
+AlcobendasContactos.exe --help
+AlcobendasContactos.exe search sac
+AlcobendasContactos.exe search cultura --district Norte
+AlcobendasContactos.exe people --party PSOE
+AlcobendasContactos.exe show policia-central
+AlcobendasContactos.exe list --category Seguridad --json
+```
+
+También puedes hacer doble clic en `alcobendas.bat` (se abre una consola y
+se muestra la ayuda). Para conservar la ventana abierta al terminar, ejecuta
+desde una consola, no con doble clic.
+
+## Nota sobre acentos en la consola
+La aplicación configura la salida en UTF-8. Si usas una consola antigua y ves
+caracteres raros, ejecuta `chcp 65001` antes de lanzar el programa.
+
+## Datos
+Los datos oficiales van incrustados en el ejecutable. Para actualizarlos sin
+recompilar, descarga los CSV actualizados y usa:
+
+```bat
+AlcobendasContactos.exe list --data-dir C:\ruta\a\data
+```
